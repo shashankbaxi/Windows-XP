@@ -51,7 +51,7 @@ You can customize this portfolio by:
 
 🖼️ Replacing icons and images to match your personal branding
 
-🔧 Version Control and Configuration.
+🔧 Version Control and Configuration
 
 📦 A Node.js–based .gitignore file is included to prevent unnecessary files (such as node_modules and environment artifacts) from being tracked in version control.
 
